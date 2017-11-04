@@ -103,8 +103,30 @@ https://channel9.msdn.com/Events/Channel9-Korea/Xamarin/Xamarin-Beginners-Skills
     }
     ```
 
+    - HockeyApp 피드백 서비스 예제
+      ```c#
+      [assemble: Dependency(typeof(FeedbackCollector))]
+      namespace FeedView.iOS
+      {
+          public class FeedbackCollector : IFeedbackCollector
+          {
+              public void ShowFeedBackView()
+              {
+                  // 구현
+              }
+          }
+      }
+      
+      ```
+      ```c#
+      // 사용
+      DependencyService.Get<IFeedbackCollector>()
+      ```
 #### - 신규기능
-
+  - [Xamarin Inspector](https://developer.xamarin.com/guides/cross-platform/inspector)
+  - [Xamarin Workbooks](https://developer.xamarin.com/guides/cross-platform/workbooks)
+  - [SkiaSharp](https://developer.xamarin.com/guides/cross-platform/drawing)
+  - [iOS Simulator for Windows](https://developer.xamarin.com/guides/cross-platform/windows/ios-simulator)
 
 ## xamarin 기본 프로젝트 똑같이 만들기
 - 2017/11/03 기준 VS2017에서 생성된 master-detail 구조의 기본 앱 똑같이 타이핑해서 만들어보고 정리해보기 
