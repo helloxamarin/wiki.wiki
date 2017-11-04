@@ -122,7 +122,7 @@ https://channel9.msdn.com/Events/Channel9-Korea/Xamarin/Xamarin-Beginners-Skills
       // 사용
       DependencyService.Get<IFeedbackCollector>()
       ```
-#### - 신규기능
+- #### 신규기능
   - [Xamarin Inspector](https://developer.xamarin.com/guides/cross-platform/inspector)
   - [Xamarin Workbooks](https://developer.xamarin.com/guides/cross-platform/workbooks)
   - [SkiaSharp](https://developer.xamarin.com/guides/cross-platform/drawing)
