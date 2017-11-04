@@ -71,16 +71,37 @@ https://channel9.msdn.com/Events/Channel9-Korea/Xamarin/Xamarin-Beginners-Skills
     }
     ```
 
-    - 예시 : shared project, xaml (위의 정의 사용하는 방법)
-    ```
+    - 예시 코드 : shared project, xaml (위의 정의 사용하는 방법)
+    ```xaml
     <ListView.Effects>
       <app:DisableSelectionEffect>
     </ListView.Effects>
     ```
 
-#### - 응용프로그램 모니터링
+- #### 응용프로그램 모니터링 *HockeyApp*
+  - HockeyApp (https://www.hockeyapp.net/features)
+  - Component 스토어에서 다운로드 가능
+  - iOS의 경우 빌드를 위해 mtouch 인수(파라미터 - Addtional Options) 추가 필요 `-cxx -gcc_flags "-lc++"
+  - 피드백 기능
 
-#### - 네이티브 서비스
+- #### 네이티브 서비스
+  - 의존성 역전 원리  
+  ![xamarin DIP](https://github.com/helloxamarin/wiki/blob/master/images/xamarin_dip.png)
+  - *DependencyService*
+    - 단순한 Xamarin Forms 빌트인 IoC 컨테이너
+    - 특성(attribute)를 사용한 서비스 구현체 등록
+    ```c#
+    [assembly: Xamarin.Forms.Dependency(typeof(FooService))]
+    ```
+    - DependencyService 클래스를 통해 서비스 제공
+    ```c#
+    DependencyService.Get<IFooService>();
+    ```
+    ```c#
+    public class FooService : IFooService
+    {
+    }
+    ```
 
 #### - 신규기능
 
