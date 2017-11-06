@@ -1,5 +1,5 @@
-동영상 링크 : https://channel9.msdn.com/Events/Channel9-Korea/Xamarin/Xamarin-Beginners-Skills
-발표자 : 이규원 님
+- 동영상 링크 : https://channel9.msdn.com/Events/Channel9-Korea/Xamarin/Xamarin-Beginners-Skills
+- 발표자 : 이규원 님
 
 ## 플랫폼 별 UI 작성
   - 플랫폼 별 UI 속성 설정
